@@ -50,7 +50,7 @@ export function SiteHeader() {
             <span className="hidden sm:inline rounded bg-cyan/20 px-1 py-0.2 text-[9px] text-cyan">Kimi</span>
           </Link>
           <a
-            href="https://github.com/DEIMER-PY/c4-ai"
+            href="https://github.com/deimercaro-dev/c4-ai"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 rounded-lg border border-rule bg-paper-raised/60 px-3 py-1.5 text-xs font-medium text-ink-soft transition-colors hover:border-cyan/50 hover:text-ink"
@@ -116,7 +116,7 @@ export function SiteFooter() {
             <div className="flex flex-col gap-2">
               <span className="text-xs font-semibold uppercase tracking-wider text-ink">Comunidad y Enlaces</span>
               <a
-                href="https://github.com/DEIMER-PY/c4-ai"
+                href="https://github.com/deimercaro-dev/c4-ai"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 text-xs text-ink-soft hover:text-ink transition-colors"

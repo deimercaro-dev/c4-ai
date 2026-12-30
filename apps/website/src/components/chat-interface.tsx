@@ -465,7 +465,7 @@ Hay **${incidents.length} incidentes reales** cargados en el almacén de evidenc
               <span>← Volver al Sitio Web</span>
             </Link>
             <a
-              href="https://github.com/DEIMER-PY/c4-ai"
+              href="https://github.com/deimercaro-dev/c4-ai"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1 rounded-lg border border-[#1e293b] bg-[#0d1322] p-1.5 text-slate-400 hover:text-white hover:border-cyan/50 transition-colors"

@@ -1,5 +1,5 @@
 // Comandos de instalación universal y ejecución rápida de C4 AI
-export const REPO_URL = "https://github.com/DEIMER-PY/c4-ai.git";
+export const REPO_URL = "https://github.com/deimercaro-dev/c4-ai.git";
 
 export const INSTALL_COMMANDS = {
   powershell: `git clone ${REPO_URL}\ncd c4-ai; .\\scripts\\install.ps1`,
