@@ -45,7 +45,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
           <div className="hidden lg:flex items-center justify-between text-xs text-muted-foreground pt-2">
             <a
-              href="https://github.com/DEIMER-PY/c4-ai"
+              href="https://github.com/deimercaro-dev/c4-ai"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 hover:text-foreground transition-colors"
@@ -72,7 +72,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           </form>
           <div className="flex items-center gap-3 sm:gap-4">
             <a
-              href="https://github.com/DEIMER-PY/c4-ai"
+              href="https://github.com/deimercaro-dev/c4-ai"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:flex items-center gap-1.5 rounded-lg border border-border bg-card/60 px-2.5 py-1.5 text-xs text-muted-foreground hover:text-foreground hover:border-primary/50 transition-colors"

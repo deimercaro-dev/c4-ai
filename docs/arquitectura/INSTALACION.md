@@ -1,7 +1,7 @@
 # Preparación local e instalación prevista
 Existen contratos, CLI y dashboard de demostración. [Guía del CLI ejecutable](CLI.md). API, PostgreSQL y Docker Compose siguen pendientes.
 ## Ahora
-git clone https://github.com/DEIMER-PY/c4-ai.git
+git clone https://github.com/deimercaro-dev/c4-ai.git
 Repositorio privado: autenticarse con cuenta colaboradora. Ejecutar python scripts/setup_obsidian.py para preparar ajustes locales; luego abrir la carpeta en Obsidian una vez.
 Abrir la carpeta del repositorio como bóveda Obsidian para navegar README, AGENTS, CLAUDE y docs; docs sola permite lectura de documentos internos.
 Validar con Python 3: python scripts/verify_docs.py (solo biblioteca estándar).
